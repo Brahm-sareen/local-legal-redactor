@@ -14,6 +14,8 @@ real names in the final draft.
 
 ---
 
+**[⬇ Download for Mac](https://github.com/Brahm-sareen/local-legal-redactor/releases/latest)** — 20 MB, macOS 11 or later. No Python, no terminal.
+
 ## Install on a Mac — no terminal, ever
 
 1. Double-click **`Local Redactor.zip`** to unzip it.
