@@ -1,0 +1,13 @@
+# Bind to loopback only. This tool's premise is that nothing leaves your
+# machine; the default (0.0.0.0) would make it reachable by anyone on your
+# WiFi. Do not change this to 0.0.0.0.
+[server]
+address = "127.0.0.1"
+headless = true
+fileWatcherType = "none"
+
+# Streamlit posts anonymous usage telemetry to its own servers by default.
+# That is a network call, which breaks the promise this tool is built on.
+# Do not change this to true.
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,14 @@
+# Build output — the .app and its zip go to GitHub Releases, never into git.
+# Committing a 20 MB binary would keep every version of it in history forever.
+dist/
+
+# Local environments and caches
+venv/
+__pycache__/
+*.pyc
+
+# Editor / agent tooling, machine-specific
+.claude/
+.qodo/
+.vscode/
+.DS_Store
